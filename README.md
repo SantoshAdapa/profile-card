@@ -1,4 +1,4 @@
-# Sai Santosh Adapa
+# Sai Santosh Adapa: Profile Card
 
 A responsive profile card page for Sai Santosh Adapa, built as one `index.html` with CSS and JavaScript included and no dependencies.
 
