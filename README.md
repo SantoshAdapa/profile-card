@@ -1,4 +1,6 @@
 # Sai Santosh Adapa: Profile Card
+Live: https://santoshadapa-profile-card.vercel.app/
+Source: https://github.com/SantoshAdapa/profile-card
 
 A responsive profile card page for Sai Santosh Adapa, built as one `index.html` with CSS and JavaScript included and no dependencies.
 
